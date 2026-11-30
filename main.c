@@ -24,7 +24,7 @@ int main(void) {
     for (int current_step = 1; current_step <= input_count; current_step++) {
         result_sum = accumulate_sum(current_step * 2);
     }              
- 
+      
     printf("%d", result_sum);
     return 0;
 }
